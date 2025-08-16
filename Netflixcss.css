@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.netflix-home-page-navbar-section {
+    background-color: #ffffff;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.netflix-logo {
+    width: 120px;
+}
+
+.language-selection {
+    height: 35px;
+    width: 60px;
+    background-color: transparent;
+    border-width: 2px;
+    border-color: #6b6b6a;
+    margin-right: 5px;
+    border-radius: 8px;
+
+}
+
+.sign-in-button {
+    font-family: "Roboto";
+    height: 35px;
+    width: 80px;
+    border-width: 0px;
+    background-color: red;
+    border-radius: 5px;
+    color: white;
+}
+
+.sign-in-text {
+    font-size: 15px;
+    font-family: "Roboto";
+    font-weight: bold;
+
+}
+
+.netflix-home-page-top-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("https://media.geeksforgeeks.org/wp-content/uploads/20240313102506/NetlfixHome-min.jpeg");
+    height: 90vh;
+    background-size: cover;
+}
+
+
+.card-title {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 60px;
+}
+
+.start-cancel-text {
+    color: #ffffff;
+    font-size: 17px;
+    font-family: "Roboto";
+}
+
+.start-cancel {
+    font-size: 20px;
+}
+
+.start-button {
+    color: #ffffff;
+    font-weight: 600;
+    font-family: "Roboto";
+    font-size: 20px;
+    height: 45px;
+    width: 150px;
+    border-width: 0px;
+    border-radius: 3px;
+    background-color: red;
+}
+
+.arrow-icon {
+    font-size: 25px;
+    margin-left: 10px;
+    color: white;
+}
+
+.netflix-home-page-content-section {
+    background-color: Black;
+}
+
+.netflix-home-page-content {
+    background-color: Black;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.sub-heading {
+    color: #ffffff;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.trending-now-items-container {
+    padding: 0px;
+    margin: 0px;
+    margin-bottom: 20px;
+}
+
+.trending-now-item-container {
+    background-color: #0d120e;
+    height: 35px;
+    width: 100%;
+    border-width: 1px;
+    border-style: solid;
+    border-color: grey;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+.item-name {
+    color: #ffffff;
+    font-size: 15px;
+    font-family: "Roboto";
+    font-weight: 500;
+}
+
+.movies-container {
+    margin-bottom: 30px;
+}
+
+.movie-image {
+    border-radius: 8px;
+    margin-right: 11px;
+    margin-bottom: 12px;
+    height: 150px;
+    width: 100px;
+}
+
+.reasons-to-join-card {
+    background-image: linear-gradient(#1a1f40, #1f1221);
+    border-radius: 8px;
+}
+
+.re-join-card-title {
+    color: #ffffff;
+    font-size: 23px;
+    font-family: "Roboto";
+}
+
+.re-join-card-description {
+    color: #a8a2a8;
+    font-size: 17px;
+    font-family: "Roboto";
+}
+
+
+.frequently-questions-container {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+.frequently-question-container {
+    background-color: #2d2d2d;
+    padding: 20px;
+}
+
+.question {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 500;
+    font-family: "Roboto";
+}
+
+.answer-card {
+    color: #ffffff;
+    background-color: #2d2d2d;
+}
+
+.answer {
+    font-size: 22px;
+}
+
+.mail-text {
+    color: #ffffff;
+    font-size: 16px;
+    font-family: "Roboto";
+}
+
+.user-input {
+    background-color: #292c37;
+    height: 45px;
+    font-size: 13px;
+    padding: 5px;
+    width: 90%;
+    border-width: 1px;
+    border-style: solid;
+    border-color: grey;
+    border-radius: 3px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+.footer-section-text {
+    color: #323f4b;
+}
+
+.footer-section-list-container {
+    list-style-type: none;
+    padding: 0px;
+}
+
+.list-item-text {
+    font-family: "Roboto";
+    font-size: 15px;
+    color: #979797;
+}
+
+.list-item {
+    text-decoration: underline;
+    padding: 5px;
+}
+
+.re-join-card-image {
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.mail-address-input {
+    width: 34%;
+}

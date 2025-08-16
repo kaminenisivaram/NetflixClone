@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <link rel="stylesheet" href="netflixcss.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="netflix-home-page-navbar-section d-flex flex-row justify-content-between fixed-top">
+        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240313101431/Netflix-Logo.png" class="netflix-logo" />
+        <button class="sign-in-button mt-3">Sign in</button>
+    </div>
+    <div class="netflix-home-page-top-section d-flex flex-column justify-content-center">
+        <div class="text-center mt-5 pr-2 pl-2">
+            <h1 class="card-title d-block d-md-none">Unlimited movies,<br /> TV shows and more</h1>
+            <h1 class="card-title title d-none d-md-block">Unlimited movies,<br /> TV shows and more</h1>
+            <p class="start-cancel-text d-block d-md-none">Starts at ₹149. Cancel at any time. </p>
+            <p class="start-cancel-text start-cancel d-none d-md-block">Starts at ₹149. Cancel at any time. </p>
+            <h1 class="mail-text">Ready to watch? Enter your email to create or restart your membership.</h1>
+            <div class="d-inline d-md-none">
+                <input type="text" class="user-input" placeholder="Email address" />
+                <div class="mt-3">
+                    <button class="start-button mb-5">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+                </div>
+            </div>
+            <div class="d-none d-md-inline">
+                <input type="text" class="user-input mail-address-input" placeholder="Email address" />
+                <button class="start-button mb-5 mt-3">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+            </div>
+        </div>
+    </div>
+    <div class="netflix-home-page-content-section d-block d-md-none">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mt-5">
+                    <h1 class="sub-heading">Trending Now</h1>
+                    <div class="movies-container">
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdrE9HuXFq1mQQzTeMT1HsLxy7aPOX8W72NftxdXcN7wfGp-NKGr_bylODRYs9pQ3wDRT7Ycd-9vTZc5B40ClvJOBbdW7YSHLYFRdfowIn_EbVRWivVyVBCMyZL4JHi0TCS1E30rfLzR7uOPegMQX23vgUf3ux-ekfFe8oWhlsGtWJ3ix2MLj91kpeQPumpU-rcox4y4NGgXivJ5pBf0j1GZdYZYzID-SCig3NxX5v4w_2OVhDddBaQ5MQA3tsZrAnhzdDy0ng_1nlMMcX6-WoPJSqdBsU70JrLD51EloQd7EHaraCv6C3AMkyiVwz2yP871uU3SLKVRqZwOCV0rasY.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaO7ECgEt1g4D_TuP1FifxLvgsYcP01mW-zRxhZpqYKIOJQD1AO0WNgr0lbVuQ-8FTp-X8ehD9Dqt2DJTgWAqhpC4dpu7IwFZtYbVMm8K5FkB3YLwTLpXqKpmAs9cqYoCV4gZgwzvC-4UFxT-SHZZ53rOdKxC1mDhq1bn567sL26t6ZRtYKwo6y85X0dhEorZARo-sn-lZjJF7sxMSa6Tj5HvQG5vdzh5ZFZO_6bAS8blNipiiAW6pPm7msfloIgVLzMkYX3OPq3oJJ0mLVFfgHhs3vd7WvhbcSEiVcANyy8WkFyVi5fvP9Tde0PpsmbcYKUME4LXste35LQUPs-N5s.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXbZAShSg0ZfQHJGZBU9G8UVF-Hp2f_ix_q8Pre3l5uk6S0WYBeDE-DWr08R2euefmOzixeDNjDTL-AEG9hM6mqe4RnMfSd_q6-X7H8WXGVRNASaC-KE3S3pugE_RGteKgbA7uR-okEzPlAfP_8BWq-QlCD02t01fCm3BQGJvUWIu8Tk6CU9oIhrqa5aCAvEcQO3XV3vPz0SISnsvuP3_HQJunFHMFL1Yhji5tz_3vqiWf6zKjFYtMiuzsug3CLuU0f9oBuPA2tKlaT5poJNaBW4O0pV59JCdL5YyXJPYDtrvzuaLFarx-Q3_YyGw6I0CX3izWBwp1ftWVv3o7pij44.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTro9ASKtRQ5-j6sBELe4Usnc9RbLSJ_dOqwvNZsYW5wVMfJsH3S2s-_eypSd6623pMxdhY21lcF5ItMLsf7VCjVuqZ-5AqmurcR7tew6hV0_91LY5jcUbc1oefAVNCJL271hXwFFk8ReYA2nC-Bd-9nlkr5VCv5Dty1DjFfQzaEPPkOY78YmLNV36a9LGWtu4OY-PYORKITFC6tFdxxUBQU3SZomE-KQvXyoSfBv9b4KLpngda_kmOSay47EMJaa-ryIDokBB-SKl0H8A24e3q1gq9jK9M7SDjjOZbziF8FTzhmVPP8Qvb1LiU7OGJM9LhA8e4OIHTGbUS6EqYXS99EhQj5yeZsJEI2AtWOPRNPBODgH4w.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeklfdicCk_ld4QF-E01zOJR-IhoMSNJ_tgIKheDdspbLmh9RFGsrhhZWDyTNbLXGXerU3AnvEEDTNa6n-Uy7cb0GQuAq2v6jWiaUXUTUU5dMSX8o4ekcPw8TJzxfv88M8OWoUDOgF8ySODd8LbNXrtKTxEDVWnZZGScAxSI-xioDakexIrRJMlbIGrdEvg.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcqGbou1WpoEYGc1I3UKWJfFT9IQgErBW8LnHQpksHJzcQTKvo6bauT8GxSYKsHH0YNPLWtTzLUVW1S3ilG9OcvFLlhy5hF1mmFKpolcYBTZ4RlKItvJfG6MKAoBrXigO3Sy81_u8HK5CpbMg6pt_ncbas7LrDqgKJVwkZAxDS0k8Dv8P23SFtqZiHxy0SyRKZXwwa5TKOd3XPhNdfMKYepFC7GCNFgcDSTJgVW6DphLHbk6_WyKL-fYPBKgyaWE0TZMXHUdgMD4SP4c4GwSqV_rKB6p.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcEmt1ana7bUQxejLHgYrAeTnq0GNVoApTCc8HbWFZN12-D-R0uNRbWhCm6qUcagIgUl55-72xApvEbG1kTxexMtKHvnL0I-SweSxHDQ6eanomoR1zspnOwOZzkl0rdHM_AuqM3iYG2s3Ru_dAxXLNwkKWvXdLevVIQsFzuI10G4gH_f-dMRLRamTHQFpu2jCgmAP7YjDLYhduIoV2sXpUtP77a8O4qzith8HuQP4KceEa-dSn6QIab-7TjiD_Ffr3xwoYuPKh_SxVZdywhBG0IhFkGpyyKQK3r2BzHUtJagE_Xm32n_SQiZ.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYWYtSFVdWBxxLYDeBEUzLQ7Ef-P7rgkxlr9PdOvT3Srz4D1UlvKtxoxuX8zovdywq2HtSsQfC8uu3zsLzp5y91wiDPp7EsFTZo.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQ84q25Tkw2oqKkcZoq6SQAiLFdRxEgBeRALlp8_C-zl2_mXFeeSqq1wghPRJsrG5OwBSxIpSIX4b_5RQQRoTn5MlfWSfi_-VkMYsa437E23hAdvrJVz1rRKMQ__2I2pbbz58dZGuAhznSRc3rSocPYDHAA-ASlpDEP4tQ79NHKxo3fP8TCPi0syulCv9bCHtrS7FezndJWKzhMachPuq5eW5pdIaJIPIJSAueYpmFVAuXaf-uEQdzaXSal3YGwStnQJgGDNY2EgQFwVxN9rc-jSLJEb.jpg" class="movie-image" />
+                    </div>
+                </div>
+                <div class="col-12">
+                    <h1 class="sub-heading">More reasons to join</h1>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Enjoy on your TV</h1>
+                        <p class="re-join-card-description">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV,
+                            Blu-ray players and more.</p>
+                        <div class="text-right p-3">
+                            <i class="fa-solid fa-tv re-join-card-image"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Download your shows to watch offline</h1>
+                        <p class="re-join-card-description"> Save your favourites easily and always have something to watch.</p>
+                        <div class="text-right p-3">
+                            <i class="fa-solid fa-circle-down re-join-card-image"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Watch everywhere</h1>
+                        <p class="re-join-card-description">Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Create profiles for kids</h1>
+                        <p class="re-join-card-description">Send kids on adventures with their favourite characters in a space made just for them -- free with your membership.</p>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <h1 class="sub-heading">Frequently Asked questions</h1>
+                    <ul class="frequently-questions-container mb-5">
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">What is Netflix?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample1" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample1">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Netflix is a streaming service that offers a wide
+                                    variety of award-winning TV shows, movies, anime,
+                                    documentaries and more – on thousands of internet-connected
+                                    devices.
+                                    <br />
+                                    <br />
+                                    you can watch as much as you want, whenever you want, without a single ad __
+                                    all for one low monthly price.There's always something new to discover and new TV shows and movies are
+                                    added every week!
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">How much does Netflix cost?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample2">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Watch Netflix on your smartphone, tablet, Smart TV,
+                                    laptop, or streaming device, all for one fixed monthly fee.
+                                    Plans range from ₹149 to ₹649 a month. No extra costs, no
+                                    contracts.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Where can I watch?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample3" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample3">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Watch anywhere, anytime. Sign in with your Netflix account
+                                    to watch instantly on the web at netflix.com from
+                                    your personal computer or on any internet-connected device that
+                                    offers the Netflix app, including smart TVs, smartphones,
+                                    tablets, streaming media players and game consoles.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">How do I cancel?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample4" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample4">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks.
+                                    There are no cancellation fees – start or stop your account anytime.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Where can I watch on Netflix?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample5" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample5">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    Netflix has an extensive library of feature films, documentaries, TV shows,
+                                    anime, award-winning Netflix originals,
+                                    and more. Watch as much as you want, anytime you want.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Is Netflix good for kids?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample6" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample6">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    The Netflix Kids experience is included in your membership
+                                    to give parents control while kids enjoy family-friendly TV shows and films
+                                    in their own space.
+                                    <br />
+                                    <br />
+                                    Kids profiles come with PIN-protected parental controls that let you restrict
+                                    the maturity rating of content kids can watch and block specific titles you don’t
+                                    want kids to see.
+                                </p>
+                            </div>
+                        </div>
+                    </ul>
+                </div>
+
+                <div class="col-12 d-inline d-md-none">
+                    <h1 class="mail-text">Ready to watch? Enter your email to create or restart your membership.</h1>
+                    <input type="text" class="user-input p-2 mb-3" placeholder="Email address" />
+                    <button class="start-button mb-5">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+                </div>
+                <div class="col-12 d-none d-md-block">
+                    <h1 class="mail-text text-center">Ready to watch? Enter your email to create or restart your membership.</h1>
+                </div>
+                <div class="col-12 d-none d-md-flex d-md-row justify-content-md-center">
+                    <input type="text" class="user-input mail-address-input" placeholder="Email address" />
+                    <button class="start-button">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+                </div>
+
+                <div class="col-12">
+                    <p class="footer-section-text list-item-text">Questions? Call <span class="list-item">000-800-919-1694</span></p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">FAQ</li>
+                        <li class="list-item-text list-item">Invester Relations</li>
+                        <li class="list-item-text list-item">Privacy</li>
+                        <li class="list-item-text list-item">Speed Test</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Help center</li>
+                        <li class="list-item-text list-item">Jobs</li>
+                        <li class="list-item-text list-item">Coiking Preferences</li>
+                        <li class="list-item-text list-item">Legal Notices</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Account</li>
+                        <li class="list-item-text list-item">Ways to watch</li>
+                        <li class="list-item-text list-item">Conporate Information</li>
+                        <li class="list-item-text list-item">Only on Netflix</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Media centre</li>
+                        <li class="list-item-text list-item">Terms of us</li>
+                        <li class="list-item-text list-item">Contact Us</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="netflix-home-page-content d-none d-md-block">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mt-5">
+                    <h1 class="sub-heading">Trending Now</h1>
+                    <div class="movies-container">
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdrE9HuXFq1mQQzTeMT1HsLxy7aPOX8W72NftxdXcN7wfGp-NKGr_bylODRYs9pQ3wDRT7Ycd-9vTZc5B40ClvJOBbdW7YSHLYFRdfowIn_EbVRWivVyVBCMyZL4JHi0TCS1E30rfLzR7uOPegMQX23vgUf3ux-ekfFe8oWhlsGtWJ3ix2MLj91kpeQPumpU-rcox4y4NGgXivJ5pBf0j1GZdYZYzID-SCig3NxX5v4w_2OVhDddBaQ5MQA3tsZrAnhzdDy0ng_1nlMMcX6-WoPJSqdBsU70JrLD51EloQd7EHaraCv6C3AMkyiVwz2yP871uU3SLKVRqZwOCV0rasY.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaO7ECgEt1g4D_TuP1FifxLvgsYcP01mW-zRxhZpqYKIOJQD1AO0WNgr0lbVuQ-8FTp-X8ehD9Dqt2DJTgWAqhpC4dpu7IwFZtYbVMm8K5FkB3YLwTLpXqKpmAs9cqYoCV4gZgwzvC-4UFxT-SHZZ53rOdKxC1mDhq1bn567sL26t6ZRtYKwo6y85X0dhEorZARo-sn-lZjJF7sxMSa6Tj5HvQG5vdzh5ZFZO_6bAS8blNipiiAW6pPm7msfloIgVLzMkYX3OPq3oJJ0mLVFfgHhs3vd7WvhbcSEiVcANyy8WkFyVi5fvP9Tde0PpsmbcYKUME4LXste35LQUPs-N5s.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXbZAShSg0ZfQHJGZBU9G8UVF-Hp2f_ix_q8Pre3l5uk6S0WYBeDE-DWr08R2euefmOzixeDNjDTL-AEG9hM6mqe4RnMfSd_q6-X7H8WXGVRNASaC-KE3S3pugE_RGteKgbA7uR-okEzPlAfP_8BWq-QlCD02t01fCm3BQGJvUWIu8Tk6CU9oIhrqa5aCAvEcQO3XV3vPz0SISnsvuP3_HQJunFHMFL1Yhji5tz_3vqiWf6zKjFYtMiuzsug3CLuU0f9oBuPA2tKlaT5poJNaBW4O0pV59JCdL5YyXJPYDtrvzuaLFarx-Q3_YyGw6I0CX3izWBwp1ftWVv3o7pij44.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTro9ASKtRQ5-j6sBELe4Usnc9RbLSJ_dOqwvNZsYW5wVMfJsH3S2s-_eypSd6623pMxdhY21lcF5ItMLsf7VCjVuqZ-5AqmurcR7tew6hV0_91LY5jcUbc1oefAVNCJL271hXwFFk8ReYA2nC-Bd-9nlkr5VCv5Dty1DjFfQzaEPPkOY78YmLNV36a9LGWtu4OY-PYORKITFC6tFdxxUBQU3SZomE-KQvXyoSfBv9b4KLpngda_kmOSay47EMJaa-ryIDokBB-SKl0H8A24e3q1gq9jK9M7SDjjOZbziF8FTzhmVPP8Qvb1LiU7OGJM9LhA8e4OIHTGbUS6EqYXS99EhQj5yeZsJEI2AtWOPRNPBODgH4w.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABeklfdicCk_ld4QF-E01zOJR-IhoMSNJ_tgIKheDdspbLmh9RFGsrhhZWDyTNbLXGXerU3AnvEEDTNa6n-Uy7cb0GQuAq2v6jWiaUXUTUU5dMSX8o4ekcPw8TJzxfv88M8OWoUDOgF8ySODd8LbNXrtKTxEDVWnZZGScAxSI-xioDakexIrRJMlbIGrdEvg.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcqGbou1WpoEYGc1I3UKWJfFT9IQgErBW8LnHQpksHJzcQTKvo6bauT8GxSYKsHH0YNPLWtTzLUVW1S3ilG9OcvFLlhy5hF1mmFKpolcYBTZ4RlKItvJfG6MKAoBrXigO3Sy81_u8HK5CpbMg6pt_ncbas7LrDqgKJVwkZAxDS0k8Dv8P23SFtqZiHxy0SyRKZXwwa5TKOd3XPhNdfMKYepFC7GCNFgcDSTJgVW6DphLHbk6_WyKL-fYPBKgyaWE0TZMXHUdgMD4SP4c4GwSqV_rKB6p.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcEmt1ana7bUQxejLHgYrAeTnq0GNVoApTCc8HbWFZN12-D-R0uNRbWhCm6qUcagIgUl55-72xApvEbG1kTxexMtKHvnL0I-SweSxHDQ6eanomoR1zspnOwOZzkl0rdHM_AuqM3iYG2s3Ru_dAxXLNwkKWvXdLevVIQsFzuI10G4gH_f-dMRLRamTHQFpu2jCgmAP7YjDLYhduIoV2sXpUtP77a8O4qzith8HuQP4KceEa-dSn6QIab-7TjiD_Ffr3xwoYuPKh_SxVZdywhBG0IhFkGpyyKQK3r2BzHUtJagE_Xm32n_SQiZ.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYWYtSFVdWBxxLYDeBEUzLQ7Ef-P7rgkxlr9PdOvT3Srz4D1UlvKtxoxuX8zovdywq2HtSsQfC8uu3zsLzp5y91wiDPp7EsFTZo.jpg" class="movie-image" />
+                        <img src="https://occ-0-2232-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQ84q25Tkw2oqKkcZoq6SQAiLFdRxEgBeRALlp8_C-zl2_mXFeeSqq1wghPRJsrG5OwBSxIpSIX4b_5RQQRoTn5MlfWSfi_-VkMYsa437E23hAdvrJVz1rRKMQ__2I2pbbz58dZGuAhznSRc3rSocPYDHAA-ASlpDEP4tQ79NHKxo3fP8TCPi0syulCv9bCHtrS7FezndJWKzhMachPuq5eW5pdIaJIPIJSAueYpmFVAuXaf-uEQdzaXSal3YGwStnQJgGDNY2EgQFwVxN9rc-jSLJEb.jpg" class="movie-image" />
+                    </div>
+                </div>
+                <div class="col-12">
+                    <h1 class="sub-heading">More reasons to join</h1>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Enjoy on your TV</h1>
+                        <p class="re-join-card-description">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV,
+                            Blu-ray players and more.</p>
+                        <div class="text-right p-3">
+                            <i class="fa-solid fa-tv re-join-card-image"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Download your shows to watch offline</h1>
+                        <p class="re-join-card-description"> Save your favourites easily and always have something to watch.</p>
+                        <div class="text-right p-3">
+                            <i class="fa-solid fa-circle-down re-join-card-image"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Watch everywhere</h1>
+                        <p class="re-join-card-description">Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="reasons-to-join-card mb-3 p-4">
+                        <h1 class="re-join-card-title">Create profiles for kids</h1>
+                        <p class="re-join-card-description">Send kids on adventures with their favourite characters in a space made just for them -- free with your membership.</p>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <h1 class="sub-heading">Frequently Asked questions</h1>
+                    <ul class="frequently-questions-container mb-5">
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">What is Netflix?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample1" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample1">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Netflix is a streaming service that offers a wide
+                                    variety of award-winning TV shows, movies, anime,
+                                    documentaries and more – on thousands of internet-connected
+                                    devices.
+                                    <br />
+                                    <br />
+                                    you can watch as much as you want, whenever you want, without a single ad __
+                                    all for one low monthly price.There's always something new to discover and new TV shows and movies are
+                                    added every week!
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">How much does Netflix cost?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample2">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Watch Netflix on your smartphone, tablet, Smart TV,
+                                    laptop, or streaming device, all for one fixed monthly fee.
+                                    Plans range from ₹149 to ₹649 a month. No extra costs, no
+                                    contracts.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Where can I watch?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample3" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample3">
+                            <div class="answer-card card card-body mb-1">
+                                <p class="answer">
+                                    Watch anywhere, anytime. Sign in with your Netflix account
+                                    to watch instantly on the web at netflix.com from
+                                    your personal computer or on any internet-connected device that
+                                    offers the Netflix app, including smart TVs, smartphones,
+                                    tablets, streaming media players and game consoles.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">How do I cancel?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample4" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample4">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks.
+                                    There are no cancellation fees – start or stop your account anytime.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Where can I watch on Netflix?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample5" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample5">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    Netflix has an extensive library of feature films, documentaries, TV shows,
+                                    anime, award-winning Netflix originals,
+                                    and more. Watch as much as you want, anytime you want.
+                                </p>
+                            </div>
+                        </div>
+                        <li class="frequently-question-container d-flex flex-row justify-content-between mt-3">
+                            <h1 class="question">Is Netflix good for kids?</h1>
+                            <p>
+                                <a class="arrow-icon" data-toggle="collapse" href="#collapseExample6" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-plus arrow-icon"></i>
+                                </a>
+                            </p>
+                        </li>
+                        <div class="collapse" id="collapseExample6">
+                            <div class="answer-card card card-body">
+                                <p class="answer">
+                                    The Netflix Kids experience is included in your membership
+                                    to give parents control while kids enjoy family-friendly TV shows and films
+                                    in their own space.
+                                    <br />
+                                    <br />
+                                    Kids profiles come with PIN-protected parental controls that let you restrict
+                                    the maturity rating of content kids can watch and block specific titles you don’t
+                                    want kids to see.
+                                </p>
+                            </div>
+                        </div>
+                    </ul>
+                </div>
+
+                <div class="col-12 d-inline d-md-none">
+                    <h1 class="mail-text">Ready to watch? Enter your email to create or restart your membership.</h1>
+                    <input type="text" class="user-input p-2 mb-3" placeholder="Email address" />
+                    <button class="start-button mb-5">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+                </div>
+                <div class="col-12 d-none d-md-block">
+                    <h1 class="mail-text text-center">Ready to watch? Enter your email to create or restart your membership.</h1>
+                </div>
+                <div class="col-12 d-none d-md-flex d-md-row justify-content-md-center mb-5">
+                    <input type="text" class="user-input mail-address-input w-50" placeholder="Email address" />
+                    <button class="start-button mt-2">Get Started <i class="fa-solid fa-chevron-right arrow-icon"></i> </button>
+                </div>
+
+                <div class="col-12">
+                    <p class="footer-section-text list-item-text">Questions? Call <span class="list-item">000-800-919-1694</span></p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">FAQ</li>
+                        <li class="list-item-text list-item">Invester Relations</li>
+                        <li class="list-item-text list-item">Privacy</li>
+                        <li class="list-item-text list-item">Speed Test</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Help center</li>
+                        <li class="list-item-text list-item">Jobs</li>
+                        <li class="list-item-text list-item">Coiking Preferences</li>
+                        <li class="list-item-text list-item">Legal Notices</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Account</li>
+                        <li class="list-item-text list-item">Ways to watch</li>
+                        <li class="list-item-text list-item">Conporate Information</li>
+                        <li class="list-item-text list-item">Only on Netflix</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <ul class="footer-section-list-container">
+                        <li class="list-item-text list-item">Media centre</li>
+                        <li class="list-item-text list-item">Terms of us</li>
+                        <li class="list-item-text list-item">Contact Us</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
